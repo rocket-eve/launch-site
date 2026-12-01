@@ -13,6 +13,10 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
 </div>
 </div>
 
+### 30 November 2026
+
+Began preparations/checkout of the block house science computers and rail GSE cable runs.  
+
 ### 27 November 2026
 
 Completed post-vibe alignments, still meeting requirements!

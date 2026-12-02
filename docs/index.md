@@ -13,6 +13,10 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
 </div>
 </div>
 
+### 1 December 2026
+
+The team worked on finalizing the mission timeline. Would you believe that the new SEUSHI instrument would prefer if we skipped the roll maneuver? The debate rages on.
+
 ### 30 November 2026
 
 Began preparations/checkout of the block house science computers and rail GSE cable runs.  

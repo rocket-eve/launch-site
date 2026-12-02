@@ -17,7 +17,7 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
 
 The team worked on finalizing the mission timeline. Would you believe that the new SEUSHI instrument would prefer if we skipped the roll maneuver? The debate rages on.
 
-[![SEUSHI instrument logo: a sushi roll riding a rocket](img/seushi-logo.png){ style="width: 12rem; max-width: 100%;" }](img/seushi-logo.png){ target="_blank" title="Click to open full size" }
+[![SEUSHI instrument logo: a sushi roll riding a rocket](img/seushi-logo.png){ style="width: 6rem; max-width: 100%;" }](img/seushi-logo.png){ target="_blank" title="Click to open full size" }
 
 ### 30 November 2026
 

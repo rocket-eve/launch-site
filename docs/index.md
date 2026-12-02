@@ -31,6 +31,15 @@ Science team went out for a traditional Thanksgiving feast. Unfortunately, it wa
 
 Today was Spin Balance and Mass Properties. Had to use some pretty sizeable lead bricks to balance the payload out, but the team got there!
 
+<div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+  <video controls preload="none" playsinline poster="img/spin-balance-horizontal-2026-11-25-poster.jpg" style="width: calc(50% - 0.5rem); min-width: 14rem; max-width: 100%;" title="Payload spinning horizontally during spin balance">
+    <source src="img/spin-balance-horizontal-2026-11-25.mp4" type="video/mp4">
+  </video>
+  <video controls preload="none" playsinline poster="img/spin-balance-vertical-2026-11-25-poster.jpg" style="width: calc(50% - 0.5rem); min-width: 14rem; max-width: 100%;" title="Payload spinning vertically during spin balance">
+    <source src="img/spin-balance-vertical-2026-11-25.mp4" type="video/mp4">
+  </video>
+</div>
+
 ### 24 November 2026
 
 Post-vibe sequence test went well! Built back up for a successful bend test in the evening.

@@ -14,9 +14,17 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
 </div>
 
 
+### 3 December 2026
+
+Today we completed the final sequence test and closed the shutter door for the last time before launch. Mission Readiness Review is tomorrow!
+
 ### 2 December 2026
 
 Completed range horizontals. We are currently awaiting the results of an S19 ATP test before final buildup.
+
+The team visited the original launch site for the V2 rockets here at WSMR.
+
+[![Science team in front of the V2 launch gantry at White Sands Missile Range](img/v2-launch-site-2026-12-02.jpg){ style="width: 13rem; max-width: 100%;" }](img/v2-launch-site-2026-12-02.jpg){ target="_blank" title="Click to open full size" }
 
 ### 1 December 2026
 

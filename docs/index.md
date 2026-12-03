@@ -13,6 +13,11 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
 </div>
 </div>
 
+
+### 2 December 2026
+
+Completed range horizontals. We are currently awaiting the results of an S19 ATP test before final buildup.
+
 ### 1 December 2026
 
 The team worked on finalizing the mission timeline. Would you believe that the new SEUSHI instrument would prefer if we skipped the roll maneuver? The debate rages on.

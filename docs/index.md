@@ -13,6 +13,9 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
 </div>
 </div>
 
+### 4 December 2026
+
+The team completed the Mission Readiness Review. The payload will be pumping through the weekend with a planned thermal test to practice launch day timing.
 
 ### 3 December 2026
 

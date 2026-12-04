@@ -18,6 +18,11 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
 
 Today we completed the final sequence test and closed the shutter door for the last time before launch. Mission Readiness Review is tomorrow!
 
+Unauthorized arachnid personnel (aka. camel spider) found in the lab was detained and removed from premises.
+
+[![Camel spider detained under an upturned glass beaker](img/camel-spider-1-2026-12-03.jpg){ style="width: 100%;" }](img/camel-spider-1-2026-12-03.jpg){ target="_blank" title="Click to open full size" style="display: inline-block; width: calc(50% - 0.5rem); min-width: 14rem; vertical-align: top;" }
+[![Camel spider under the beaker, seen from the side](img/camel-spider-2-2026-12-03.jpg){ style="width: 100%;" }](img/camel-spider-2-2026-12-03.jpg){ target="_blank" title="Click to open full size" style="display: inline-block; width: calc(50% - 0.5rem); min-width: 14rem; vertical-align: top;" }
+
 ### 2 December 2026
 
 Completed range horizontals. We are currently awaiting the results of an S19 ATP test before final buildup.

@@ -13,6 +13,10 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
 </div>
 </div>
 
+### 7 December 2026
+
+The payload was moved out of the Vehicle Assembly Building (VAB) and down the road to the rail today where it joined the two waiting motors. All systems were turned and and all systems failed to set off the motors, a successful boom test!
+
 ### 4 December 2026
 
 The team completed the Mission Readiness Review. The payload will be pumping through the weekend with a planned thermal test to practice launch day timing.

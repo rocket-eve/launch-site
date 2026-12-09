@@ -19,6 +19,12 @@ After rigging was completed, a turn on test, and horizontal sequence test, the t
 
 [![The 36.406 payload rigged to the launcher rail with the team at work behind it](img/payload-rigging-2026-12-08.jpg){ style="width: 18rem; max-width: 100%;" }](img/payload-rigging-2026-12-08.jpg){ target="_blank" title="Click to open full size" }
 
+Using the new SEUSHI instrument, we plan to measure spatially resolved soft X-ray (SXR) spectra from two solar active regions (NOAA AR 14587 and AR 14588). The image below shows the current locations of the active regions on the solar disk, as seen in SDO/AIA 193 Å imagery.
+
+[![SDO/AIA 193 Å image of the Sun on 8 December 2026 with active regions AR 14587 and AR 14588 inside a grey rectangular band marking the SEUSHI field of view](img/sun-active-regions-2026-12-08.jpg){ style="width: 22rem; max-width: 100%;" }](img/sun-active-regions-2026-12-08.jpg){ target="_blank" title="Click to open full size" }
+
+SEUSHI will perform photon-counting imaging spectroscopy, measuring the energy and spatial location of individual soft X-ray photons detected within the grey rectangular region!
+
 ### 7 December 2026
 
 The payload was moved out of the Vehicle Assembly Building (VAB) and down the road to the rail today where it joined the two waiting motors. All systems were turned on and all systems failed to set off the motors, a successful boom test!

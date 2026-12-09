@@ -21,7 +21,7 @@ After rigging was completed, a turn on test, and horizontal sequence test, the t
 
 ### 7 December 2026
 
-The payload was moved out of the Vehicle Assembly Building (VAB) and down the road to the rail today where it joined the two waiting motors. All systems were turned and and all systems failed to set off the motors, a successful boom test!
+The payload was moved out of the Vehicle Assembly Building (VAB) and down the road to the rail today where it joined the two waiting motors. All systems were turned on and all systems failed to set off the motors, a successful boom test!
 
 ### 4 December 2026
 

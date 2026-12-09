@@ -13,6 +13,12 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
 </div>
 </div>
 
+### 8 December 2026
+
+After rigging was completed, a turn on test, and horizontal sequence test, the team made their way to the Terrier motor to add our signatures to the fins. Vertical check is tomorrow!
+
+[![The 36.406 payload rigged to the launcher rail with the team at work behind it](img/payload-rigging-2026-12-08.jpg){ style="width: 18rem; max-width: 100%;" }](img/payload-rigging-2026-12-08.jpg){ target="_blank" title="Click to open full size" }
+
 ### 7 December 2026
 
 The payload was moved out of the Vehicle Assembly Building (VAB) and down the road to the rail today where it joined the two waiting motors. All systems were turned and and all systems failed to set off the motors, a successful boom test!

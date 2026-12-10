@@ -3,7 +3,7 @@
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem;" markdown>
 <div style="flex: 1 1 10rem;" markdown>
 
-The latest updates on the status of the NASA 36.406 solar EUV calibration rocket launch will be shared below. The launch is scheduled for December 11, 2026.
+The latest updates on the status of the NASA 36.406 solar EUV calibration rocket launch will be shared below. The launch is scheduled for December 11, 2026. You can watch a livestream of the launch at <https://video.ibm.com/WSTF-WSMR>{ target="_blank" }, which should begin coverage around 11:30 am MT (1:30 pm ET) on December 11th.
 
 </div>
 <div style="flex: 0 0 auto;" markdown>
@@ -12,6 +12,16 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
 
 </div>
 </div>
+
+<div style="position: relative; padding-top: 56.25%; margin: 1rem 0;">
+  <iframe src="https://video.ibm.com/embed/20168850" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allowfullscreen allow="autoplay; fullscreen" title="WSTF-WSMR launch livestream"></iframe>
+</div>
+
+### 9 December 2026
+
+Vertical checks successfully completed. Preliminary arming will be done tomorrow after visitors have been taken to sign the rocket.
+
+For visitors coming for the WSMR LC-16 launch site tour on Thursday December 10, please go to the WSMR Missile Park Museum parking lot by 9 AM. This is just to the left after going through the WSMR gate. Then Ellie Hill will lead our NASA 36.406 visitor group to the LC-16 site.
 
 ### 8 December 2026
 

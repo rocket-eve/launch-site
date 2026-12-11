@@ -17,6 +17,12 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
   <iframe src="https://video.ibm.com/embed/20168850" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allowfullscreen allow="autoplay; fullscreen" title="WSTF-WSMR launch livestream"></iframe>
 </div>
 
+
+### T-30m
+
+Vertical checks complete, ready to start the hot count at 11:45.
+
+
 ### T-1hr 10m
 
 Pump extracted. Heading for Vertical checks.

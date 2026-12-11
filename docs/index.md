@@ -17,6 +17,16 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
   <iframe src="https://video.ibm.com/embed/20168850" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allowfullscreen allow="autoplay; fullscreen" title="WSTF-WSMR launch livestream"></iframe>
 </div>
 
+### T-10 hrs
+
+Experiment Blockhouse on station! Cryo-cooler is up and running to cool the MEGS and SEUSHI instruments. Our requirement is less than -50C on MEGS and 0C on SEUSHI.
+
+
+### 10 December 2026
+
+First crew of visitors got a tour out to the rocket prior to preliminary arming.Arming went well and we are now ready for launch day.
+
+
 ### 9 December 2026
 
 Vertical checks successfully completed. Preliminary arming will be done tomorrow after visitors have been taken to sign the rocket.

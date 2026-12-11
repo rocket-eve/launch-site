@@ -17,6 +17,10 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
   <iframe src="https://video.ibm.com/embed/20168850" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allowfullscreen allow="autoplay; fullscreen" title="WSTF-WSMR launch livestream"></iframe>
 </div>
 
+### T-4 hrs
+
+Horizontal checks complete, standing by for vertical check.
+
 ### T-9 hrs
 
 Cooling continues, MEGS is approaching -20 while SEUSHI is contemplating dipping below room temperature. They are each connected to the main cryo-block using thermal straps, but SEUSHIs was engineered to have worse thermal contact to accomodate the differing thermal requirements.

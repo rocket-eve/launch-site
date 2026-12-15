@@ -3,7 +3,7 @@
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem;" markdown>
 <div style="flex: 1 1 10rem;" markdown>
 
-The latest updates on the status of the NASA 36.406 solar EUV calibration rocket launch will be shared below. The launch is scheduled for December 11, 2026. You can watch a livestream of the launch at <https://video.ibm.com/WSTF-WSMR>{ target="_blank" }, which should begin coverage around 11:30 am MT (1:30 pm ET) on December 11th.
+The latest updates on the status of the NASA 36.406 solar EUV calibration rocket launch will be shared below. The launch occurred on December 11, 2026. Below you can see a highlights video from the launch on 12/11/26.
 
 </div>
 <div style="flex: 0 0 auto;" markdown>
@@ -14,9 +14,12 @@ The latest updates on the status of the NASA 36.406 solar EUV calibration rocket
 </div>
 
 <div style="position: relative; padding-top: 56.25%; margin: 1rem 0;">
-  <iframe src="https://video.ibm.com/embed/20168850" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allowfullscreen allow="autoplay; fullscreen" title="WSTF-WSMR launch livestream"></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/cZ5evh74d0Y" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;" allowfullscreen allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" title="NASA 36.406 launch highlights video"></iframe>
 </div>
 
+### 15 December 2026
+
+The science team is now back at LASP and going through the data from what appears to have been a very successful launch.
 
 ### T-30m
 

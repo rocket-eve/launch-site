@@ -3,7 +3,7 @@
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem;" markdown>
 <div style="flex: 1 1 10rem;" markdown>
 
-The latest updates on the status of the NASA 36.406 solar EUV calibration rocket launch will be shared below. The launch occurred on December 11, 2026. Below you can see a highlights video from the launch on 12/11/26.
+The latest updates on the status of the NASA 36.406 solar EUV calibration rocket launch will be shared below. The launch occurred on December 11, 2026 and below you can see a highlights video from the on-board cameras.
 
 </div>
 <div style="flex: 0 0 auto;" markdown>

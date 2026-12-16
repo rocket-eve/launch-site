@@ -9,7 +9,7 @@ theme:
     logo: bootstrap/rocket-takeoff-fill
   favicon: img/rocket-takeoff-fill.svg  
 nav: 
-  - Launch Updates: index.md
+  - 36.406: index.md
   - 36.389: 36.389.md
   - About: about.md
   - Media: media.md
